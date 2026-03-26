@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 📊 Amazon Products Analysis
 
 ## 📌 Overview
@@ -10,7 +11,7 @@ The goal is to understand how pricing strategies and discounts impact customer p
 
 ## 🎯 Objectives
 
-* Analyze product pricing distribution
+* Analyze product pricing distributions
 * Evaluate discount effectiveness
 * Explore the relationship between price and customer ratings
 * Identify high-value products (low price + high rating)
@@ -79,3 +80,6 @@ Amazon product dataset including pricing, discount percentage, and ratings.
 ## 📬 Contact
 
 Feel free to connect with me on LinkedIn or explore more projects on my GitHub.
+=======
+# amazon-product-analysis
+>>>>>>> 3b7755b85b96245addf3e25e34c890fb6937db45
